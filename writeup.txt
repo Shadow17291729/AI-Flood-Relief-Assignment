@@ -1,0 +1,16 @@
+Even though I have taken help from  LLMs in terms of discussing ideas and coding practices, all my code is written by me.
+I initially created the code myself. After that, I discussed the implementation with ChatGPT, and we worked together to identify errors, fix bugs and improve the code.
+
+## Approach
+
+I used Local Search with Simulated Annealing to solve the flood relief distribution problem.
+
+First, I created an initial delivery plan using a greedy approach. Then, I improved the solution by making changes to helicopter routes and checking whether the new solution was better.
+
+Simulated Annealing helped explore different possible solutions. It also allowed some worse solutions to be accepted during the search to avoid getting stuck in a local optimum.
+
+The program keeps track of the best solution found and generates the final delivery plan in the required output format.
+
+## Conclusion
+
+The approach aims to find a good relief distribution plan while satisfying the helicopter and village constraints.
